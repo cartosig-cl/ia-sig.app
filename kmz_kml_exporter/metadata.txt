@@ -1,0 +1,28 @@
+[general]
+name=Exportador KMZ/KML con Leyenda
+qgisMinimumVersion=4.0
+qgisMaximumVersion=4.99
+description=Plugin para exportar capas vectoriales a formatos KMZ y KML con leyenda embebida para Google Earth Pro
+version=1.0.0
+author=OpenCode
+email=opencode@example.com
+about=Este plugin permite exportar capas vectoriales de QGIS a formatos KMZ y KML, incluyendo una leyenda embebida que se muestra automáticamente al abrir el archivo en Google Earth Pro. Soporta puntos, líneas y polígonos, preservando los estilos y simbología de QGIS.
+
+changelog=
+    Versión 1.0.0:
+    - Primera versión del plugin
+    - Exportación a KML y KMZ
+    - Leyenda embebida en HTML
+    - Soporte para múltiples geometrías
+    - Interfaz gráfica de usuario
+
+tags=kml,kmz,google earth,export,leyenda,legend,vector
+
+homepage=https://github.com/opencode/kmz_kml_exporter
+tracker=https://github.com/opencode/kmz_kml_exporter/issues
+repository=https://github.com/opencode/kmz_kml_exporter
+icon=icon.png
+experimental=False
+deprecated=False
+
+server=False
