@@ -2,44 +2,12 @@
 # Compressed files
 *.zip
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
-.venv/
-venv/
-env/
+# Environment
 .env
 .env.local
 *.env.*
 
-# Build/dist directories
-build/
-dist/
-*.egg-info/
-
-# Editors/IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Logs
+# Logs and temp files
 *.log
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Temporary files
 *.tmp
-*.temp
 ```
